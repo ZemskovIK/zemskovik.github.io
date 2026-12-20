@@ -795,6 +795,7 @@ section {
 .timeline-desc {
   font-size: 0.88rem;
   color: var(--muted);
+  white-space: pre-line;
   line-height: 1.7;
 }
 

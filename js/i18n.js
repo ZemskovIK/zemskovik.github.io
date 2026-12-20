@@ -7,7 +7,7 @@ const translations = {
     'btn-projects': 'Мои проекты',
     'btn-github': 'GitHub',
     'stat-1-label': 'года в IT',
-    'stat-2-label': 'часов кода',
+    'stat-2-label': 'коммитов',
     'stat-3-label': 'любви к разработке',
     'terminal-title': '~ zemskovik — bash',
     'terminal-cmd': 'cat whoami.json',
@@ -67,7 +67,8 @@ const translations = {
     'experience-0-date': 'Февраль 2026 - н.в.',
     'experience-0-title': 'Backend-разработчик',
     'experience-0-org': 'НТЦ Вулкан',
-    'experience-0-desc': 'Backend-разработка сервисов автоматизации голосовых коммуникаций и видеоаналитики.',
+    'experience-0-desc': `Разработка backend-сервисов для голосовых ассистентов и видеоаналитики.
+    REST API, JWT/RBAC, миграции БД, интеграция RAG, оптимизация производительности.`,
 
   },
   en: {
@@ -82,7 +83,7 @@ const translations = {
     'btn-projects': 'View Projects',
     'btn-github': 'GitHub',
     'stat-1-label': 'years in IT',
-    'stat-2-label': 'hours of code',
+    'stat-2-label': 'commits',
     'stat-3-label': 'love of development',
     'terminal-title': '~ zemskovik - bash',
     'terminal-cmd': 'cat whoami.json',
@@ -149,7 +150,8 @@ const translations = {
     'experience-0-date': 'February 2026 - present',
     'experience-0-title': 'Backend Developer',
     'experience-0-org': 'NTC Vulkan',
-    'experience-0-desc': 'Backend development for voice communication automation and video analytics services.',
+    'experience-0-desc': `Backend development for voice assistants and video analytics services.
+    REST API, JWT/RBAC, DB migrations, RAG integration, performance optimization.`,
   }
 };
 
